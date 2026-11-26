@@ -3,26 +3,26 @@
 > Bu dosya ekibinizin tasarım kararlarıdır. AI bu kararları okuyup uygular.
 > **Tur 2'den önce** Persona ve Ton'u mutlaka doldurun. Stil ayarlarında bir seçenek seçin ya da `AI seçsin` bırakın; o zaman AI personaya göre seçip nedenini söyler.
 
-**Grup:** TODO: grup adı ve üyeler
+**Grup:** Oralet - Alper
 
-**Brief:** TODO: seçtiğiniz brief dosyası (örn. `brief/02-ortak-kasa.md`). Liste: [brief/README.md](brief/README.md)
+**Brief:** 01-donem.md Liste: [brief/README.md](brief/README.md)
 
 ## 1. Persona
 
 Uygulamayı kim kullanıyor? Tek bir gerçekçi kişi yazın.
 
-- **İsim, yaş, bölüm:** TODO (örn. Ece, 21, İşletme 3. sınıf)
-- **Ne istiyor:** TODO (örn. ay sonunda ev arkadaşlarıyla tartışmadan hesaplaşmak)
-- **Ne onu rahatsız ediyor:** TODO (örn. kimin neyi ödediğini WhatsApp'ta geriye kaydırarak aramak)
-- **Uygulamayı ne zaman açıyor:** TODO (örn. marketten dönünce ve ay sonunda, dizüstünde)
+- **Kerem, 22, Yazilim muhendisligi:** 
+- **Her donem olan sinavlar ve projelerin tarihlerini ayarlamak ve one gore plan yapmak:** 
+- **Bazi projelerin ve sinavlarin tarihlerinin cakismasi ve zamanin olmamasi** 
+- **Her ay basinda dizustu bilgisayardan aciyor** 
 
 ## 2. Ton
 
 Uygulama nasıl hissettirmeli? **3 kelime** seçin.
 
-TODO (örn. net, sakin, güvenilir)
+net kararli ve atesli
 
-Ve **olmaması gereken** 1 kelime: TODO (örn. çocuksu)
+Ve **olmaması gereken** 1 kelime: ai gibi
 
 ## 3. Stil ayarları
 
@@ -30,23 +30,24 @@ Her satırda bir seçenek yazın ya da `AI seçsin` bırakın. Bütün kombinasy
 
 | Ayar | Seçenekler | Seçiminiz |
 | --- | --- | --- |
-| Açılış teması | `koyu` · `açık` (ikisi de yapılır) | TODO |
-| Nötr ton | `neutral` · `warm` (sıcak) · `cool` (soğuk) | AI seçsin |
-| Vurgu rengi | `blue` · `green` · `amber` · `coral` · `teal` · `mono` | AI seçsin |
-| Köşe şekli | `sharp` (keskin) · `soft` (yumuşak) · `round` (yuvarlak) | AI seçsin |
-| Yoğunluk | `compact` (sıkı) · `comfortable` (rahat) | AI seçsin |
-| Font | Geist · IBM Plex Sans · Manrope · Instrument Sans · Figtree · Schibsted Grotesk | AI seçsin |
+| Açılış teması | `koyu` · `açık` (ikisi de yapılır) | koyu |
+| Nötr ton | `neutral` · `warm` (sıcak) · `cool` (soğuk) | cool |
+| Vurgu rengi | `blue` · `green` · `amber` · `coral` · `teal` · `mono` | coral |
+| Köşe şekli | `sharp` (keskin) · `soft` (yumuşak) · `round` (yuvarlak) | sharp |
+| Yoğunluk | `compact` (sıkı) · `comfortable` (rahat) | compact |
+| Font | Geist · IBM Plex Sans · Manrope · Instrument Sans · Figtree · Schibsted Grotesk | Geist |
 
 Vurgu rengi küçük işaretlerde kullanılır (seçili satırın kenarı, canlı nokta, son veri). Hiçbir zaman bir satırı ya da paneli boyamaz. Gölge yok; derinlik katman ve ince çizgiyle verilir.
 
 Listede olmayan bir renk isterseniz hex kodunu yazın ve iki temada kontrastını kontrol edin: https://webaim.org/resources/contrastchecker/ (metin en az 4.5:1, grafik ve kenarlık en az 3:1).
 
+
 ## 4. Referans
 
 Beğendiğiniz 1–2 uygulama veya site ve **neyini** beğendiğiniz:
 
-- TODO (örn. Splitwise: kimin kime borçlu olduğunu tek satırda göstermesi)
+- Trello: elemanlarin suruklenerek yer degistirmesi
 
 ## 5. Kesinlikle olmasın
 
-- TODO (örn. mor gradient, emoji ikon)
+- mor gradient, emoji ikon

@@ -222,4 +222,10 @@ Example:
   **Örnek:** `Per 3 Ara · 13:30` ilk sütunda, etkinlik adı ikinci sütunda.
 -->
 
-- _No team rules yet._
+-Kural: etkinlik tablosundaki eventler degistirebilsin.  
+  Neden: Öğrenci eventi degistirmek istediginde bunu nasil yapacagi net sekilde gozukmuyor.  
+  Örnek: etkinlik tablosunda poi kisminda degistirilebilmeli ve tablo uzerindeki cardlar suruklenebilir olmalidir.
+
+-kural: Sayfanin en basindaki veriler canli bir sekilde guncellenip gosterilmeli 
+  Neden: Öğrenci event eklediginde oradaki veriler ayni kaliyor  
+  Örnek: Veriler guncellenmeli.
